@@ -1,0 +1,38 @@
+﻿<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JK Plus — Keep the picture. Choose the voice.</title>
+<meta property="og:image" content="https://kleverbatista-max.github.io/JK-Plus-Showcase/images/cover-en.jpg">
+<link rel="icon" href="images/avatar.png"><link rel="stylesheet" href="style.css">
+<header><a href="#">JK Plus</a><nav><a href="#tv">Fire TV</a><a href="#faq">FAQ</a><a href="es.html">Español</a></nav></header>
+<main><div class="hero"><img src="images/cover-en.jpg" width="1440" height="760" alt="JK Plus — Keep the picture. Choose the voice."></div>
+<div class="deck"><div><small>A home cinema companion for Nuvio</small>
+<h1>The picture in 4K.<br>The voices you grew up with.</h1></div>
+<div><p>You finally find your favorite film in 4K. You press play, and the dub you remember is missing. The 720p edition has it.</p>
+<p>JK Plus brings the picture from one edition and the soundtrack from a compatible second edition together on Fire TV. You choose what to watch in Nuvio.</p>
+<a class="cta" href="#tv">Explore the TV preview ↓</a></div></div>
+<div class="night" id="tv"><div class="deck"><div><small>Fire TV field test &nbsp; / &nbsp; 01</small>
+<h2>Inception.<br>Or, in Spanish, <i>Origen.</i></h2>
+<p>In our test, 4K video from Inception played with the Latin American Spanish dub from a 720p copy of Origen. After a few minutes of preparation, playback started without another click.</p>
+<p>Select a stage to see the preparation screens.</p>
+<div class="buttons"><button type="button" aria-pressed="false">Connection</button><button type="button" aria-pressed="true">Sync</button><button type="button" aria-pressed="false">Start</button></div></div>
+<figure><img class="tv" width="1280" height="720" src="images/progreso.png" alt="Fire TV preparation screen"><figcaption aria-live="polite"></figcaption></figure></div></div>
+<section><small>On your computer &nbsp; / &nbsp; 02</small>
+<h2>Movie night, at your pace.</h2>
+<div class="cols"><div><h3>Start now or wait?</h3><p>If the copy already has the track you want, choose Ver ahora to play it directly. For a mix, start once the first segments are ready or wait for the full copy. You decide how much disk space to use.</p>
+<img loading="lazy" src="images/clean2.png" alt="Temporary cache settings"></div>
+<div><h3>A look behind playback.</h3><p>See how much is cached, how fast data reaches the TV and how much the audio needed to move. In one test, voices and lips were nearly two seconds apart. JK Plus compensated for that gap.</p>
+<img loading="lazy" src="images/estadisticas.png" alt="Playback statistics"></div></div>
+<p class="note">Illustrative Windows screens. Version 1.2.3 has a Spanish interface.</p></section>
+<section class="rule" id="faq"><small>JK Plus &nbsp; / &nbsp; 03</small><h2>Before you press play</h2>
+<details><summary>Do I need another app on Fire TV?</summary><p>Only Nuvio on the TV. JK Plus requires a computer on the same network. Keep it awake throughout playback. If it shuts down, the TV can only play what it already received.</p></details>
+<details><summary>Can I choose from every add-on and language?</summary><p>You can pair compatible editions available within JK Plus. Automatic selection favors Latin American Spanish. You can also choose a track and adjust timing manually. The project does not add a universal audio picker to Nuvio.</p></details>
+<details><summary>Will every pair stay in sync?</summary><p>Both editions need the same cut. Extra scenes can throw the dialogue off. Startup depends on the connection, and seeking beyond the cache can involve another wait.</p></details>
+<details><summary>Does this include a movie library?</summary><p>The temporary cache lives on your computer. JK Plus supplies no films, cloud library or access to paid services. Only use content you are authorized to play.</p></details>
+<details><summary>Where can I download it?</summary><p>This is a preview of a private build. Playback excerpts were tested on Windows with Fire TV. A full-length viewing and the Mac build remain unverified. There is no public download.</p></details>
+</section></main>
+<footer class="rule"><span>© KleverBatista-max · Independent project, unaffiliated with Nuvio</span><a href="https://github.com/KleverBatista-max/JK-Plus-Showcase/issues">Share feedback ↗</a></footer>
+<script>
+const stages=["20% · Checking the connection.","60% · Checking sync halfway through the film.","90% · Loading the opening segment."],buttons=[...document.querySelectorAll('button')];
+function show(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));document.querySelector('.tv').src='images/'+['tv2','progreso','tv7'][i]+'.png';document.querySelector('figcaption').textContent=stages[i]}
+buttons.forEach((b,i)=>b.onclick=()=>show(i));show(1)
+</script></html>
