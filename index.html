@@ -1,19 +1,19 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>JK Plus · Your local debrid for Nuvio — Keep the picture. Choose the voice.</title>
+<link rel="icon" href="images/jk-plus.png"><title>JK Plus · Your local debrid for Nuvio — Keep the picture. Choose the voice.</title>
 <meta property="og:image" content="https://kleverbatista-max.github.io/JK-Plus-Showcase/images/cover-en.jpg">
 <link rel="icon" href="images/avatar.png"><link rel="stylesheet" href="style.css">
-<header><a href="#">JK Plus <span class="positioning">Your local debrid for Nuvio</span></a><nav><a href="#tv">Fire TV</a><a href="#faq">FAQ</a><a href="es.html">Español</a></nav></header>
+<header><a href="#"><img src="images/jk-plus.png" width="32" height="32" alt="" style="vertical-align:middle;margin-right:8px">JK Plus <span class="positioning">Your local debrid for Nuvio</span></a><nav><a href="#tv">Fire TV</a><a href="#faq">FAQ</a><a href="es.html">Español</a></nav></header>
 <main><div class="hero"><img src="images/cover-en.jpg" width="1440" height="760" alt="JK Plus — Keep the picture. Choose the voice."></div>
 <div class="deck"><div><small>Your local debrid for Nuvio</small>
 <h1>The picture in 4K.<br>The voices you grew up with.</h1><p>Your PC downloads and temporarily stores video as you watch on Fire TV. The cache lives in your home and fills from available sources.</p></div>
 <div><p>You finally find your favorite film in 4K. You press play, and the dub you remember is missing. The 720p edition has it.</p>
 <p>JK Plus brings the picture from one edition and the soundtrack from a compatible second edition together on Fire TV. You choose what to watch in Nuvio.</p>
 <a class="cta" href="#tv">Explore the TV preview ↓</a></div></div>
-<div class="night" id="tv"><div class="deck"><div><small>Fire TV field test &nbsp; / &nbsp; 01</small>
+<div class="night" id="tv"><div class="deck"><div><small>Fire TV loading screen &nbsp; / &nbsp; 01</small>
 <h2>Inception.<br>Or, in Spanish, <i>Origen.</i></h2>
 <p>In our test, 4K video from Inception played with the Latin American Spanish dub from a 720p copy of Origen. After a few minutes of preparation, playback started without another click.</p>
-<p>Select a stage to see the preparation screens.</p>
+<p>Version 1.2.4 shows elapsed time, speed, peers and cache usage. Values are examples.</p>
 <div class="buttons"><button type="button" aria-pressed="false">Connection</button><button type="button" aria-pressed="true">Sync</button><button type="button" aria-pressed="false">Start</button></div></div>
 <figure><img class="tv" width="1280" height="720" src="images/progreso.png" alt="Fire TV preparation screen"><figcaption aria-live="polite"></figcaption></figure></div></div>
 <section><small>On your computer &nbsp; / &nbsp; 02</small>
@@ -24,7 +24,7 @@
 <img loading="lazy" src="images/estadisticas.png" alt="Playback statistics"></div></div>
 <p class="note">Illustrative Windows screens. Version 1.2.3 has a Spanish interface.</p></section>
 <section class="rule" id="faq"><small>JK Plus &nbsp; / &nbsp; 03</small><h2>Before you press play</h2>
-<details><summary>How do I reconnect JK Plus?</summary><p>Start JK Plus on your computer. In Nuvio, open Addons and select Manage from phone. If your Windows version has a Conectar button, enter the IP address of your TV in the Fire TV tab, click Conectar and confirm in Nuvio. JK Plus remembers the address. For manual setup, keep the QR code visible and open the address shown on your TV in a browser on the same network. Add the full link from Fire TV → Copiar enlace, save and confirm on the TV. Once connected, just start JK Plus on your computer. Keep your link private.</p></details>
+<details><summary>How do I reconnect JK Plus?</summary><p>Start JK Plus on your computer. In Nuvio, open Addons and select Manage from phone. In version 1.2.4 for Windows and Mac, enter the IP address of your TV in the Fire TV tab, click Conectar and confirm in Nuvio. JK Plus remembers the address. For manual setup, keep the QR code visible and open the address shown on your TV in a browser on the same network. Add the full link from Fire TV → Copiar enlace, save and confirm on the TV. Once connected, just start JK Plus on your computer. Keep your link private.</p></details>
 <details><summary>Do I need another app on Fire TV?</summary><p>Only Nuvio on the TV. JK Plus requires a computer on the same network. Keep it awake throughout playback. If it shuts down, the TV can only play what it already received.</p></details>
 <details><summary>Can I choose from every add-on and language?</summary><p>You can pair compatible editions available within JK Plus. Automatic selection favors Latin American Spanish. You can also choose a track and adjust timing manually. The project does not add a universal audio picker to Nuvio.</p></details>
 <details><summary>Will every pair stay in sync?</summary><p>Both editions need the same cut. Extra scenes can throw the dialogue off. Startup depends on the connection, and seeking beyond the cache can involve another wait.</p></details>
@@ -33,7 +33,7 @@
 </section></main>
 <footer class="rule"><span>© KleverBatista-max · Independent project, unaffiliated with Nuvio</span><a href="https://github.com/KleverBatista-max/JK-Plus-Showcase/issues">Share feedback ↗</a></footer>
 <script>
-const stages=["20% · Checking the connection.","60% · Checking sync halfway through the film.","90% · Loading the opening segment."],buttons=[...document.querySelectorAll('button')];
+const stages=["15% · Checking the connection.","65% · Checking sync halfway through the film.","90% · Loading the opening segment."],buttons=[...document.querySelectorAll('button')];
 function show(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));document.querySelector('.tv').src='images/'+['tv2','progreso','tv7'][i]+'.png';document.querySelector('figcaption').textContent=stages[i]}
 buttons.forEach((b,i)=>b.onclick=()=>show(i));show(1)
 </script></html>
