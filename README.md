@@ -1,6 +1,8 @@
-﻿[![JK Plus · Keep the picture. Choose the voice.](images/cover-en.jpg)](https://kleverbatista-max.github.io/JK-Plus-Showcase/)
+[![JK Plus · Keep the picture. Choose the voice.](images/cover-en.jpg)](https://kleverbatista-max.github.io/JK-Plus-Showcase/)
 
-# JK Plus · 4K video with the dub you remember
+# JK Plus · Your local debrid for Nuvio
+
+Your PC downloads and temporarily stores video as you watch on Fire TV. The cache lives in your home and fills from available sources.
 
 **[Explore the interactive showcase →](https://kleverbatista-max.github.io/JK-Plus-Showcase/)** · **[Ver la presentación en español →](https://kleverbatista-max.github.io/JK-Plus-Showcase/es.html)**
 
@@ -22,7 +24,7 @@ In a Windows and Fire TV test, we paired the 4K picture from *Inception* with La
 
 JK Plus 1.2.3 is a **private preview** with a Spanish interface. This public showcase contains product images and information only. The Windows and Fire TV test covered excerpts. Mac and full-length playback remain unverified. Pairing is limited to compatible sources available to JK Plus. This is an independent companion and does not add a native cross-provider picker to Nuvio.
 
-### JK Plus · Tu debrid casero para Nuvio
+### JK Plus · Tu debrid local para Nuvio
 
 Conserva la imagen 4K y elige las voces de otra edición compatible. La preparación y la caché temporal se quedan en tu ordenador. Desde el Fire TV puedes elegir qué ver con el control de siempre.
 
